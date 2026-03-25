@@ -1,0 +1,67 @@
+[
+  {
+    "chain": "evm",
+    "from": "0x6663f7154286e7654da70194e887ae788cdfa80c",
+    "signature": "0xa0fa43ae1ff2c686a64a7c8a4a58d6ee6ee8b0f7012f35a327e6a993ca0600b058e51d9110019ebe9a722c30560ee864eb219006cbe9b5a77ff890271e79d8831b",
+    "payload": {
+      "domain": {
+        "name": "BatchExecutor",
+        "version": "1",
+        "chainId": 1,
+        "verifyingContract": "0x69c4e08498Bb2c9B6867eD96130Ec85dE8933D8A"
+      },
+      "types": {
+        "EIP712Domain": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "version",
+            "type": "string"
+          },
+          {
+            "name": "chainId",
+            "type": "uint256"
+          },
+          {
+            "name": "verifyingContract",
+            "type": "address"
+          }
+        ],
+        "Execute": [
+          {
+            "name": "from",
+            "type": "address"
+          },
+          {
+            "name": "nonce",
+            "type": "uint256"
+          },
+          {
+            "name": "deadline",
+            "type": "uint256"
+          },
+          {
+            "name": "callsHash",
+            "type": "bytes32"
+          }
+        ]
+      },
+      "primaryType": "Execute",
+      "message": {
+        "from": "0x6663f7154286e7654da70194e887ae788cdfa80c",
+        "nonce": 1,
+        "deadline": 1773634392,
+        "callsHash": "0x83fa043887d3b942d59582d738affbb59464610676e4feba8a79240bde089bc6"
+      },
+      "calls": [
+        {
+          "to": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "data": "0xa9059cbb0000000000000000000000002ec1d39573fb917b8b60348c7b51ffcc2bbad3050000000000000000000000000000000000000000000000000000000000989680"
+        }
+      ]
+    },
+    "savedAt": "2026-03-15T22:19:00.950Z"
+  }
+]

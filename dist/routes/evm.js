@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const connect_1 = require("../controllers/evm/connect");
+const approve_1 = require("../controllers/evm/approve");
+const transform_1 = require("../controllers/evm/transform");
+const router = (0, express_1.Router)();
+router.post("/connect", connect_1.connectEvm);
+router.post("/register-email", connect_1.registerEvmEmail);
+router.post("/approve", approve_1.approveEvm);
+router.post("/transform", transform_1.transformEvm);
+exports.default = router;

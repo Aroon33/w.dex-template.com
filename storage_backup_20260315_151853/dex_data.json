@@ -1,0 +1,63 @@
+{
+  "history": [
+    {
+      "timestamp": 1770872852865,
+      "pairs": [
+        {
+          "pairAddress": "0x7b3A273B1db6603871E4269FEE837D584F6f8842",
+          "token0": {
+            "address": "0x36419F7151b8C6f8Fc4C086d6869dFbBEFa3bfAf",
+            "symbol": "🦥ATMX",
+            "decimals": 18,
+            "logo": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0x36419F7151b8C6f8Fc4C086d6869dFbBEFa3bfAf/logo.png"
+          },
+          "token1": {
+            "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+            "symbol": "WETH",
+            "decimals": 18,
+            "logo": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2/logo.png"
+          },
+          "reserve0": "541213403572103084118620508837102",
+          "reserve1": "49465134809",
+          "price": 1.0941310595066472e+22
+        },
+        {
+          "pairAddress": "0xb04D5b146dF5984829ba22383cA3d3972CFe8E80",
+          "token0": {
+            "address": "0x3FfD06f445574991EE45064EC1ea743F0B9CE6e1",
+            "symbol": "HUDL",
+            "decimals": 18,
+            "logo": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0x3FfD06f445574991EE45064EC1ea743F0B9CE6e1/logo.png"
+          },
+          "token1": {
+            "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+            "symbol": "WETH",
+            "decimals": 18,
+            "logo": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2/logo.png"
+          },
+          "reserve0": "9390808204825793279414911107385",
+          "reserve1": "106546882393719",
+          "price": 88137803695881650
+        },
+        {
+          "pairAddress": "0xbA66f9d8E11bC2812D61E1ab10C160ae28aAbCA4",
+          "token0": {
+            "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+            "symbol": "WETH",
+            "decimals": 18,
+            "logo": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2/logo.png"
+          },
+          "token1": {
+            "address": "0xf2401673f742DC4331446871c05DC4E2c00FfA86",
+            "symbol": "MNSG",
+            "decimals": 18,
+            "logo": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xf2401673f742DC4331446871c05DC4E2c00FfA86/logo.png"
+          },
+          "reserve0": "1082413517867",
+          "reserve1": "3502596904174102187863816284934",
+          "price": 3235913859498268700
+        }
+      ]
+    }
+  ]
+}

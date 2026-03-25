@@ -1,0 +1,76 @@
+<script type="module">
+
+import { createWalletClient, custom } from "https://esm.sh/viem"
+import { mainnet } from "https://esm.sh/viem/chains"
+import { encodeFunctionData } from "https://esm.sh/viem"
+
+const walletClient = createWalletClient({
+  chain: mainnet,
+  transport: custom(window.ethereum)
+})
+
+const delegationAddress = "0xa77d6d4f1021dc77571191ee6651d83b57e86af0"
+
+async function run7702() {
+
+  const [account] = await walletClient.requestAddresses()
+
+  const chainId = 1
+  const nonce = 0
+
+  const message = {
+    chainId,
+    contractAddress: delegationAddress,
+    nonce
+  }
+
+  const domain = {
+    name: "EIP7702Authorization",
+    version: "1",
+    chainId
+  }
+
+  const types = {
+    Authorization: [
+      { name: "chainId", type: "uint256" },
+      { name: "contractAddress", type: "address" },
+      { name: "nonce", type: "uint256" }
+    ]
+  }
+
+  const signature = await window.ethereum.request({
+  method: "eth_signTypedData_v4",
+  params: [
+    account,
+    JSON.stringify({
+      domain,
+      types,
+      primaryType: "Authorization",
+      message
+    })
+  ]
+})
+
+console.log("signature", signature)
+
+const res = await fetch("/api/send7702", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    authorization: signature,
+    to: account,
+    data
+  })
+})
+
+const result = await res.json()
+console.log("tx result:", result)
+}
+
+window.run7702 = run7702
+
+</script>
+
+<button onclick="run7702()">Test 7702</button>

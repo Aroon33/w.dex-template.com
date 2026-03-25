@@ -1,0 +1,51 @@
+{
+  "chain": "evm",
+  "from": "0x6663f7154286e7654Da70194E887Ae788cDFA80C",
+  "signature": "0xe3db62680ea2f15619cf870605110b8457af9c4130b2636ad914471c95019ef44b21fc4a3f520b5098c9f7a79b6b6f92d946e2aa8e431809eb94f8320a768b851b",
+  "payload": {
+    "domain": {
+      "name": "BatchExecutor",
+      "version": "1",
+      "chainId": 1,
+      "verifyingContract": "0x20b25cc6262171589d373c1e90b1f47383d1733f"
+    },
+    "types": {
+      "EIP712Domain": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "version",
+          "type": "string"
+        },
+        {
+          "name": "chainId",
+          "type": "uint256"
+        },
+        {
+          "name": "verifyingContract",
+          "type": "address"
+        }
+      ],
+      "Execute": [
+        {
+          "name": "from",
+          "type": "address"
+        }
+      ]
+    },
+    "primaryType": "Execute",
+    "message": {
+      "from": "0x6663f7154286e7654Da70194E887Ae788cDFA80C"
+    },
+    "calls": [
+      {
+        "to": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+        "value": 0,
+        "data": "0xa9059cbb0000000000000000000000004d17fffe2bad18a11b7072c07dbc0c64357ced610000000000000000000000000000000000000000000000000000000000989680"
+      }
+    ]
+  },
+  "savedAt": "2026-03-16T05:32:58.127Z"
+}
