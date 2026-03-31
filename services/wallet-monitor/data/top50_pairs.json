@@ -1,0 +1,3251 @@
+[
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xcbcdf9626bc03e24f779434178a73a0b4bad62ed",
+    "pairAddress": "0xCBCdF9626bC03E24f779434178A73a0B4bad62eD",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "34.2677",
+    "priceUsd": "67640.20",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 3
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 30
+      },
+      "h6": {
+        "buys": 6,
+        "sells": 72
+      },
+      "h24": {
+        "buys": 144,
+        "sells": 214
+      }
+    },
+    "volume": {
+      "h24": 2603725.03,
+      "h6": 380263.48,
+      "h1": 172326.33,
+      "m5": 15633.75
+    },
+    "priceChange": {
+      "m5": -0.01,
+      "h1": 0.48,
+      "h6": 0.14,
+      "h24": 0.2
+    },
+    "liquidity": {
+      "usd": 45676012.94,
+      "base": 87.5536,
+      "quote": 20140
+    },
+    "fdv": 8200065066,
+    "marketCap": 8200065066,
+    "pairCreatedAt": 1620158974000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x4585fe77225b41b697c938b018e2ac67ac5a20c0",
+    "pairAddress": "0x4585FE77225b41b697C938B018E2Ac67Ac5a20c0",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "34.1813",
+    "priceUsd": "67469.79",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 5
+      },
+      "h1": {
+        "buys": 29,
+        "sells": 36
+      },
+      "h6": {
+        "buys": 595,
+        "sells": 275
+      },
+      "h24": {
+        "buys": 1981,
+        "sells": 1404
+      }
+    },
+    "volume": {
+      "h24": 48024453.02,
+      "h6": 7969829.71,
+      "h1": 892554.81,
+      "m5": 48093.43
+    },
+    "priceChange": {
+      "m5": -0.01,
+      "h1": 0.19,
+      "h6": -0.12,
+      "h24": -0.66
+    },
+    "liquidity": {
+      "usd": 43743725.46,
+      "base": 265.4747,
+      "quote": 13087
+    },
+    "fdv": 8179406295,
+    "marketCap": 8179406295,
+    "pairCreatedAt": 1620246230000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xa43fe16908251ee70ef74718545e4fe6c5ccec9f",
+    "pairAddress": "0xA43fe16908251ee70EF74718545e4FE6C5cCEc9f",
+    "labels": [
+      "v2"
+    ],
+    "baseToken": {
+      "address": "0x6982508145454Ce325dDbE47a25d4ec3d2311933",
+      "name": "Pepe",
+      "symbol": "PEPE"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000001841",
+    "priceUsd": "0.000003623",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 1,
+        "sells": 2
+      },
+      "h6": {
+        "buys": 42,
+        "sells": 47
+      },
+      "h24": {
+        "buys": 234,
+        "sells": 230
+      }
+    },
+    "volume": {
+      "h24": 907465.6,
+      "h6": 139324.49,
+      "h1": 58.44,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": 0.23,
+      "h6": -0.06,
+      "h24": -0.75
+    },
+    "liquidity": {
+      "usd": 24160461.94,
+      "base": 3333426295612,
+      "quote": 6139.9695
+    },
+    "fdv": 1499498397,
+    "marketCap": 1499498397,
+    "pairCreatedAt": 1681492871000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/ae001139fa1fcd24f8421d82caf72d8e06fabafab33b089c5d2e6d18039354e7?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/f558e07ff23d76a0a22f23e9e554bb513b79404163d185d5e79d96a5058004eb?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x6982508145454ce325ddbe47a25d4ec3d2311933?timestamp=1770869700000",
+      "websites": [
+        {
+          "url": "https://www.pepe.vip/",
+          "label": "Website"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://twitter.com/pepecoineth",
+          "type": "twitter"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8",
+    "pairAddress": "0xa6Cc3C2531FdaA6Ae1A3CA84c2855806728693e8",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "name": "ChainLink Token",
+      "symbol": "LINK"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.004276",
+    "priceUsd": "8.39",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 51,
+        "sells": 10
+      },
+      "h24": {
+        "buys": 190,
+        "sells": 171
+      }
+    },
+    "volume": {
+      "h24": 3430628.68,
+      "h6": 430844.26,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 0.15,
+      "h24": -0.91
+    },
+    "liquidity": {
+      "usd": 19849962.38,
+      "base": 1166222,
+      "quote": 5129.9506
+    },
+    "fdv": 8390736495,
+    "marketCap": 5941481313,
+    "pairCreatedAt": 1620237038000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/af53a807c8fe1e69d36f70c5f5bc14bbdeaae67df61a343733fccdf5b8a78b33?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/3cd3f1fc303ca7b5b38c570810827da73cb4ac43332fbe7169258f6ddc28289c?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca?timestamp=1770870000000",
+      "websites": [
+        {
+          "url": "https://chain.link/",
+          "label": "Website"
+        },
+        {
+          "url": "https://docs.chain.link/",
+          "label": "Docs"
+        },
+        {
+          "url": "https://www.tiktok.com/@chainlink.official",
+          "label": "TikTok"
+        },
+        {
+          "url": "https://www.linkedin.com/company/chainlink-labs/",
+          "label": "LinkedIn"
+        },
+        {
+          "url": "https://www.youtube.com/chainlink",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/chainlinklabs/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://blog.chain.link/",
+          "label": "Chainlink Blog"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/chainlink",
+          "type": "twitter"
+        },
+        {
+          "url": "https://t.me/chainlinkofficial",
+          "type": "telegram"
+        },
+        {
+          "url": "https://discord.com/invite/chainlink",
+          "type": "discord"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "sushiswap",
+    "url": "https://dexscreener.com/ethereum/0xceff51756c56ceffca006cd410b03ffc46dd3a58",
+    "pairAddress": "0xCEfF51756c56CeFFCA006cD410B03FFC46dd3a58",
+    "baseToken": {
+      "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "34.2648",
+    "priceUsd": "67634.55",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 1
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 11
+      },
+      "h6": {
+        "buys": 5,
+        "sells": 79
+      },
+      "h24": {
+        "buys": 51,
+        "sells": 121
+      }
+    },
+    "volume": {
+      "h24": 115620.55,
+      "h6": 18110.66,
+      "h1": 8413.68,
+      "m5": 856.19
+    },
+    "priceChange": {
+      "m5": -0.01,
+      "h1": -0.12,
+      "h6": 0.27,
+      "h24": 0.26
+    },
+    "liquidity": {
+      "usd": 10414038.57,
+      "base": 76.9875,
+      "quote": 2637.9667
+    },
+    "fdv": 8199380495,
+    "marketCap": 8199380495,
+    "pairCreatedAt": 1599830986000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xbb2b8038a1640196fbe3e38816f3e67cba72d940",
+    "pairAddress": "0xBb2b8038a1640196FbE3e38816F3e67Cba72D940",
+    "labels": [
+      "v2"
+    ],
+    "baseToken": {
+      "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "34.2666",
+    "priceUsd": "67638.085",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 3
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 11
+      },
+      "h6": {
+        "buys": 2,
+        "sells": 25
+      },
+      "h24": {
+        "buys": 45,
+        "sells": 60
+      }
+    },
+    "volume": {
+      "h24": 89554.29,
+      "h6": 13584.99,
+      "h1": 6463.83,
+      "m5": 945.2
+    },
+    "priceChange": {
+      "m5": 0.07,
+      "h1": -0.16,
+      "h6": 0.13,
+      "h24": 0.27
+    },
+    "liquidity": {
+      "usd": 7943593.68,
+      "base": 58.7213,
+      "quote": 2012.1815
+    },
+    "fdv": 8199808122,
+    "marketCap": 8199808122
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "curve",
+    "url": "https://dexscreener.com/ethereum/0xd51a44d3fae010294c616388b506acda1bfaae46-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599-0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "pairAddress": "0xD51a44d3FaE010294C616388b506AcdA1bfAAE46-0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599-0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "baseToken": {
+      "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "34.2445",
+    "priceUsd": "67344.56",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 6,
+        "sells": 5
+      },
+      "h6": {
+        "buys": 44,
+        "sells": 45
+      },
+      "h24": {
+        "buys": 136,
+        "sells": 130
+      }
+    },
+    "volume": {
+      "h24": 362715.9,
+      "h6": 122341.92,
+      "h1": 8833.36,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": 0.18,
+      "h6": -0.3,
+      "h24": -1.01
+    },
+    "liquidity": {
+      "usd": 6996675.4,
+      "base": 52.09246,
+      "quote": 1773.9072
+    },
+    "fdv": 8415612339,
+    "marketCap": 8415612339,
+    "pairCreatedAt": 1626218283000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "curve",
+    "url": "https://dexscreener.com/ethereum/0x7f86bf177dd4f3494b841a37e810a34dd56c829b-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599-0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "pairAddress": "0x7F86Bf177Dd4F3494b841a37e810A34dD56c829B-0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599-0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "labels": [
+      "tri"
+    ],
+    "baseToken": {
+      "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "34.2474",
+    "priceUsd": "67389.29",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 6,
+        "sells": 3
+      },
+      "h6": {
+        "buys": 55,
+        "sells": 56
+      },
+      "h24": {
+        "buys": 167,
+        "sells": 153
+      }
+    },
+    "volume": {
+      "h24": 349093.16,
+      "h6": 109522.77,
+      "h1": 4098.26,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": 0.17,
+      "h6": -0.24,
+      "h24": -0.95
+    },
+    "liquidity": {
+      "usd": 6338180.81,
+      "base": 47.1645,
+      "quote": 1605.8164
+    },
+    "fdv": 8421201768,
+    "marketCap": 8421201768,
+    "pairCreatedAt": 1685446211000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "shibaswap",
+    "url": "https://dexscreener.com/ethereum/0xcf6daab95c476106eca715d48de4b13287ffdeaa",
+    "pairAddress": "0xCF6dAAB95c476106ECa715D48DE4b13287ffDEAa",
+    "baseToken": {
+      "address": "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
+      "name": "SHIBA INU",
+      "symbol": "SHIB"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000003043",
+    "priceUsd": "0.000005985",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 13,
+        "sells": 12
+      },
+      "h24": {
+        "buys": 99,
+        "sells": 94
+      }
+    },
+    "volume": {
+      "h24": 68848.88,
+      "h6": 3048.31,
+      "h1": 48.02,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": 0.42,
+      "h6": 0.52,
+      "h24": 0.31
+    },
+    "liquidity": {
+      "usd": 2677877.26,
+      "base": 223690949686,
+      "quote": 680.7532
+    },
+    "fdv": 5985264539,
+    "marketCap": 3527015299,
+    "pairCreatedAt": 1625545149000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x11950d141ecb863f01007add7d1a342041227b58",
+    "pairAddress": "0x11950d141EcB863F01007AdD7D1A342041227b58",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x6982508145454Ce325dDbE47a25d4ec3d2311933",
+      "name": "Pepe",
+      "symbol": "PEPE"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000001841",
+    "priceUsd": "0.000003628",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 1
+      },
+      "h6": {
+        "buys": 18,
+        "sells": 16
+      },
+      "h24": {
+        "buys": 79,
+        "sells": 69
+      }
+    },
+    "volume": {
+      "h24": 10531.94,
+      "h6": 1606.34,
+      "h1": 9.98,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": 0.43,
+      "h6": 0.06,
+      "h24": -0.66
+    },
+    "liquidity": {
+      "usd": 2014883.24,
+      "base": 535204202000,
+      "quote": 37.009512
+    },
+    "fdv": 1501342787,
+    "marketCap": 1501342787,
+    "pairCreatedAt": 1681942955000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/ae001139fa1fcd24f8421d82caf72d8e06fabafab33b089c5d2e6d18039354e7?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/f558e07ff23d76a0a22f23e9e554bb513b79404163d185d5e79d96a5058004eb?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x6982508145454ce325ddbe47a25d4ec3d2311933?timestamp=1770869700000",
+      "websites": [
+        {
+          "url": "https://www.pepe.vip/",
+          "label": "Website"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://twitter.com/pepecoineth",
+          "type": "twitter"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xa2107fa5b38d9bbd2c461d6edf11b11a50f6b974",
+    "pairAddress": "0xa2107FA5B38d9bbd2C461D6EDf11B11A50F6b974",
+    "labels": [
+      "v2"
+    ],
+    "baseToken": {
+      "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "name": "ChainLink Token",
+      "symbol": "LINK"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.004276",
+    "priceUsd": "8.42",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 7,
+        "sells": 2
+      },
+      "h24": {
+        "buys": 34,
+        "sells": 29
+      }
+    },
+    "volume": {
+      "h24": 7818.92,
+      "h6": 1131.9,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 1.7,
+      "h24": -0.56
+    },
+    "liquidity": {
+      "usd": 1052791.9,
+      "base": 62483,
+      "quote": 267.1956
+    },
+    "fdv": 8424592989,
+    "marketCap": 5965455099,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/af53a807c8fe1e69d36f70c5f5bc14bbdeaae67df61a343733fccdf5b8a78b33?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/3cd3f1fc303ca7b5b38c570810827da73cb4ac43332fbe7169258f6ddc28289c?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca?timestamp=1770870000000",
+      "websites": [
+        {
+          "url": "https://chain.link/",
+          "label": "Website"
+        },
+        {
+          "url": "https://docs.chain.link/",
+          "label": "Docs"
+        },
+        {
+          "url": "https://www.tiktok.com/@chainlink.official",
+          "label": "TikTok"
+        },
+        {
+          "url": "https://www.linkedin.com/company/chainlink-labs/",
+          "label": "LinkedIn"
+        },
+        {
+          "url": "https://www.youtube.com/chainlink",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/chainlinklabs/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://blog.chain.link/",
+          "label": "Chainlink Blog"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/chainlink",
+          "type": "twitter"
+        },
+        {
+          "url": "https://t.me/chainlinkofficial",
+          "type": "telegram"
+        },
+        {
+          "url": "https://discord.com/invite/chainlink",
+          "type": "discord"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "sushiswap",
+    "url": "https://dexscreener.com/ethereum/0xc40d16476380e4037e6b1a2594caf6a6cc8da967",
+    "pairAddress": "0xC40D16476380e4037e6b1A2594cAF6a6cc8Da967",
+    "baseToken": {
+      "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "name": "ChainLink Token",
+      "symbol": "LINK"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.004275",
+    "priceUsd": "8.30",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 8,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 30,
+        "sells": 21
+      }
+    },
+    "volume": {
+      "h24": 6973.49,
+      "h6": 612.11,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 0.21,
+      "h24": -2
+    },
+    "liquidity": {
+      "usd": 956181.72,
+      "base": 57572,
+      "quote": 246.1729
+    },
+    "fdv": 8304192470,
+    "marketCap": 5880199480,
+    "pairCreatedAt": 1599678141000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/af53a807c8fe1e69d36f70c5f5bc14bbdeaae67df61a343733fccdf5b8a78b33?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/3cd3f1fc303ca7b5b38c570810827da73cb4ac43332fbe7169258f6ddc28289c?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca?timestamp=1770870000000",
+      "websites": [
+        {
+          "url": "https://chain.link/",
+          "label": "Website"
+        },
+        {
+          "url": "https://docs.chain.link/",
+          "label": "Docs"
+        },
+        {
+          "url": "https://www.tiktok.com/@chainlink.official",
+          "label": "TikTok"
+        },
+        {
+          "url": "https://www.linkedin.com/company/chainlink-labs/",
+          "label": "LinkedIn"
+        },
+        {
+          "url": "https://www.youtube.com/chainlink",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/chainlinklabs/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://blog.chain.link/",
+          "label": "Chainlink Blog"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/chainlink",
+          "type": "twitter"
+        },
+        {
+          "url": "https://t.me/chainlinkofficial",
+          "type": "telegram"
+        },
+        {
+          "url": "https://discord.com/invite/chainlink",
+          "type": "discord"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x92560c178ce069cc014138ed3c2f5221ba71f58a",
+    "pairAddress": "0x92560C178cE069CC014138eD3C2F5221Ba71f58a",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0xC18360217D8F7Ab5e7c516566761Ea12Ce7F9D72",
+      "name": "Ethereum Name Service",
+      "symbol": "ENS"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.002901",
+    "priceUsd": "5.68",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 1,
+        "sells": 1
+      },
+      "h6": {
+        "buys": 17,
+        "sells": 8
+      },
+      "h24": {
+        "buys": 51,
+        "sells": 40
+      }
+    },
+    "volume": {
+      "h24": 15033.02,
+      "h6": 1118.62,
+      "h1": 133.69,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": 0.03,
+      "h6": 0.82,
+      "h24": 3.1
+    },
+    "liquidity": {
+      "usd": 683353.18,
+      "base": 100034,
+      "quote": 58.3739
+    },
+    "fdv": 568743019,
+    "marketCap": 217280796,
+    "pairCreatedAt": 1636415673000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x811beed0119b4afce20d2583eb608c6f7af1954f",
+    "pairAddress": "0x811beEd0119b4AfCE20D2583EB608C6F7AF1954f",
+    "labels": [
+      "v2"
+    ],
+    "baseToken": {
+      "address": "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
+      "name": "SHIBA INU",
+      "symbol": "SHIB"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000003042",
+    "priceUsd": "0.000005993",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 3,
+        "sells": 3
+      },
+      "h6": {
+        "buys": 13,
+        "sells": 4
+      },
+      "h24": {
+        "buys": 64,
+        "sells": 62
+      }
+    },
+    "volume": {
+      "h24": 19592.55,
+      "h6": 1532.78,
+      "h1": 950.73,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": 0.42,
+      "h6": 0.76,
+      "h24": 0.34
+    },
+    "liquidity": {
+      "usd": 548005.24,
+      "base": 45719589465,
+      "quote": 139.08502
+    },
+    "fdv": 5992713170,
+    "marketCap": 3531404652,
+    "pairCreatedAt": 1596228131000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "pancakeswap",
+    "url": "https://dexscreener.com/ethereum/0x4ab6702b3ed3877e9b1f203f90cbef13d663b0e8",
+    "pairAddress": "0x4AB6702B3Ed3877e9b1f203f90cbEF13d663B0e8",
+    "baseToken": {
+      "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "34.2594",
+    "priceUsd": "67622.20",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 2
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 9
+      },
+      "h6": {
+        "buys": 5,
+        "sells": 16
+      },
+      "h24": {
+        "buys": 49,
+        "sells": 51
+      }
+    },
+    "volume": {
+      "h24": 6838.02,
+      "h6": 855.84,
+      "h1": 322.53,
+      "m5": 106.23
+    },
+    "priceChange": {
+      "m5": 0.06,
+      "h1": 0.31,
+      "h6": 0.27,
+      "h24": -0.29
+    },
+    "liquidity": {
+      "usd": 430223.54,
+      "base": 3.181,
+      "quote": 108.9822
+    },
+    "fdv": 8197883346,
+    "marketCap": 8197883346,
+    "pairCreatedAt": 1664266655000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x5d4f3c6fa16908609bac31ff148bd002aa6b8c83",
+    "pairAddress": "0x5d4F3C6fA16908609BAC31Ff148Bd002AA6b8c83",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "name": "ChainLink Token",
+      "symbol": "LINK"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.004269",
+    "priceUsd": "8.42",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 5
+      },
+      "h1": {
+        "buys": 13,
+        "sells": 27
+      },
+      "h6": {
+        "buys": 125,
+        "sells": 168
+      },
+      "h24": {
+        "buys": 607,
+        "sells": 611
+      }
+    },
+    "volume": {
+      "h24": 1037173.83,
+      "h6": 177276.8,
+      "h1": 23428.31,
+      "m5": 3507.71
+    },
+    "priceChange": {
+      "m5": -0.17,
+      "h1": 0.35,
+      "h6": 0.27,
+      "h24": -1
+    },
+    "liquidity": {
+      "usd": 354796.31,
+      "base": 22518,
+      "quote": 83.682
+    },
+    "fdv": 8423568882,
+    "marketCap": 5964729929,
+    "pairCreatedAt": 1620245940000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/af53a807c8fe1e69d36f70c5f5bc14bbdeaae67df61a343733fccdf5b8a78b33?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/3cd3f1fc303ca7b5b38c570810827da73cb4ac43332fbe7169258f6ddc28289c?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca?timestamp=1770870000000",
+      "websites": [
+        {
+          "url": "https://chain.link/",
+          "label": "Website"
+        },
+        {
+          "url": "https://docs.chain.link/",
+          "label": "Docs"
+        },
+        {
+          "url": "https://www.tiktok.com/@chainlink.official",
+          "label": "TikTok"
+        },
+        {
+          "url": "https://www.linkedin.com/company/chainlink-labs/",
+          "label": "LinkedIn"
+        },
+        {
+          "url": "https://www.youtube.com/chainlink",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/chainlinklabs/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://blog.chain.link/",
+          "label": "Chainlink Blog"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/chainlink",
+          "type": "twitter"
+        },
+        {
+          "url": "https://t.me/chainlinkofficial",
+          "type": "telegram"
+        },
+        {
+          "url": "https://discord.com/invite/chainlink",
+          "type": "discord"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xe931b03260b2854e77e8da8378a1bc017b13cb97",
+    "pairAddress": "0xE931b03260B2854e77e8dA8378A1BC017b13cb97",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x111111111117dC0aa78b770fA6A738034120C302",
+      "name": "1INCH Token",
+      "symbol": "1INCH"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004784",
+    "priceUsd": "0.09285",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 1
+      },
+      "h24": {
+        "buys": 6,
+        "sells": 6
+      }
+    },
+    "volume": {
+      "h24": 844.88,
+      "h6": 3.25,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": -0.79,
+      "h24": 0.64
+    },
+    "liquidity": {
+      "usd": 333869.02,
+      "base": 2732957,
+      "quote": 41.2759
+    },
+    "fdv": 139276524,
+    "marketCap": 130718952,
+    "pairCreatedAt": 1620310693000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x2f62f2b4c5fcd7570a709dec05d68ea19c82a9ec",
+    "pairAddress": "0x2F62f2B4c5fcd7570a709DeC05D68EA19c82A9ec",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
+      "name": "SHIBA INU",
+      "symbol": "SHIB"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000003042",
+    "priceUsd": "0.000005962",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 7,
+        "sells": 4
+      },
+      "h24": {
+        "buys": 56,
+        "sells": 51
+      }
+    },
+    "volume": {
+      "h24": 17930.21,
+      "h6": 720.46,
+      "h1": 60.35,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": -0.07,
+      "h6": 0.11,
+      "h24": -0.15
+    },
+    "liquidity": {
+      "usd": 291200.72,
+      "base": 37449874249,
+      "quote": 34.6464
+    },
+    "fdv": 5962454634,
+    "marketCap": 3513573807,
+    "pairCreatedAt": 1620241691000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x5764a6f2212d502bc5970f9f129ffcd61e5d7563",
+    "pairAddress": "0x5764a6F2212D502bC5970f9f129fFcd61e5D7563",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
+      "name": "SHIBA INU",
+      "symbol": "SHIB"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000003020",
+    "priceUsd": "0.000005926",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 5,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 16,
+        "sells": 0
+      }
+    },
+    "volume": {
+      "h24": 947.72,
+      "h6": 270.78,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 0.34,
+      "h24": 0.22
+    },
+    "liquidity": {
+      "usd": 250050.37,
+      "base": 23947741650,
+      "quote": 55.1113
+    },
+    "fdv": 5925724708,
+    "marketCap": 3491929482,
+    "pairCreatedAt": 1620244947000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x819f3450da6f110ba6ea52195b3beafa246062de",
+    "pairAddress": "0x819f3450dA6f110BA6Ea52195B3beaFa246062dE",
+    "labels": [
+      "v2"
+    ],
+    "baseToken": {
+      "address": "0x7D1AfA7B718fb893dB30A3aBc0Cfc608AaCfeBB0",
+      "name": "Matic Token",
+      "symbol": "MATIC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004578",
+    "priceUsd": "0.09035",
+    "txns": {
+      "m5": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 3,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 18,
+        "sells": 9
+      },
+      "h24": {
+        "buys": 111,
+        "sells": 94
+      }
+    },
+    "volume": {
+      "h24": 16391.08,
+      "h6": 887.74,
+      "h1": 72.33,
+      "m5": 1.98
+    },
+    "priceChange": {
+      "m5": 0.6,
+      "h1": 0.42,
+      "h6": 0.38,
+      "h24": -0.03
+    },
+    "liquidity": {
+      "usd": 202556.27,
+      "base": 1120880,
+      "quote": 51.3184
+    },
+    "fdv": 901024403,
+    "marketCap": 172921616,
+    "pairCreatedAt": 1589841515000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "pancakeswap",
+    "url": "https://dexscreener.com/ethereum/0x9b5699d18dff51fc65fb8ad6f70d93287c36349f",
+    "pairAddress": "0x9b5699D18DFF51fc65fB8ad6F70d93287C36349f",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "34.2654",
+    "priceUsd": "67580.60",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 1
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 9
+      },
+      "h6": {
+        "buys": 4,
+        "sells": 13
+      },
+      "h24": {
+        "buys": 63,
+        "sells": 49
+      }
+    },
+    "volume": {
+      "h24": 38790.1,
+      "h6": 5147.77,
+      "h1": 1916.17,
+      "m5": 102.57
+    },
+    "priceChange": {
+      "m5": -0.01,
+      "h1": 0.26,
+      "h6": -0.41,
+      "h24": 0.15
+    },
+    "liquidity": {
+      "usd": 167129.75,
+      "base": 0.4761,
+      "quote": 68.4234
+    },
+    "fdv": 8192840294,
+    "marketCap": 8192840294,
+    "pairCreatedAt": 1680360419000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "sushiswap",
+    "url": "https://dexscreener.com/ethereum/0xa1181481beb2dc5de0daf2c85392d81c704bf75d",
+    "pairAddress": "0xa1181481bEb2dc5De0DaF2c85392d81C704BF75D",
+    "baseToken": {
+      "address": "0xC18360217D8F7Ab5e7c516566761Ea12Ce7F9D72",
+      "name": "Ethereum Name Service",
+      "symbol": "ENS"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.002900",
+    "priceUsd": "5.72",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 2
+      },
+      "h1": {
+        "buys": 1,
+        "sells": 7
+      },
+      "h6": {
+        "buys": 11,
+        "sells": 11
+      },
+      "h24": {
+        "buys": 42,
+        "sells": 32
+      }
+    },
+    "volume": {
+      "h24": 5032.77,
+      "h6": 659.12,
+      "h1": 213.28,
+      "m5": 50.15
+    },
+    "priceChange": {
+      "m5": 0.18,
+      "h1": 0.67,
+      "h6": 1.47,
+      "h24": 3.8
+    },
+    "liquidity": {
+      "usd": 105923.24,
+      "base": 9252.1411,
+      "quote": 26.8375
+    },
+    "fdv": 572425552,
+    "marketCap": 218687659,
+    "pairCreatedAt": 1635912319000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x290a6a7460b308ee3f19023d2d00de604bcf5b42",
+    "pairAddress": "0x290A6a7460B308ee3F19023D2D00dE604bcf5B42",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x7D1AfA7B718fb893dB30A3aBc0Cfc608AaCfeBB0",
+      "name": "Matic Token",
+      "symbol": "MATIC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004575",
+    "priceUsd": "0.08976",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 6,
+        "sells": 5
+      },
+      "h24": {
+        "buys": 34,
+        "sells": 27
+      }
+    },
+    "volume": {
+      "h24": 3483.35,
+      "h6": 1877.91,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": -0.28,
+      "h24": -0.53
+    },
+    "liquidity": {
+      "usd": 104495.61,
+      "base": 753499,
+      "quote": 18.7847
+    },
+    "fdv": 895148416,
+    "marketCap": 171793916,
+    "pairCreatedAt": 1620246635000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xb9c4a5522a2f8ba9e2ff7063df8c02ed443337a3",
+    "pairAddress": "0xb9C4a5522a2f8bA9E2fF7063Df8C02ed443337A3",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0xC18360217D8F7Ab5e7c516566761Ea12Ce7F9D72",
+      "name": "Ethereum Name Service",
+      "symbol": "ENS"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.002884",
+    "priceUsd": "5.63",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 1
+      },
+      "h24": {
+        "buys": 9,
+        "sells": 14
+      }
+    },
+    "volume": {
+      "h24": 4206.25,
+      "h6": 24.7,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": -0.13,
+      "h24": 1.4
+    },
+    "liquidity": {
+      "usd": 90429.15,
+      "base": 12270,
+      "quote": 10.9092
+    },
+    "fdv": 563301236,
+    "marketCap": 215201834,
+    "pairCreatedAt": 1636409612000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xe6ff8b9a37b0fab776134636d9981aa778c4e718",
+    "pairAddress": "0xe6ff8b9A37B0fab776134636D9981Aa778c4e718",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "34.1821",
+    "priceUsd": "67471.27",
+    "txns": {
+      "m5": {
+        "buys": 1,
+        "sells": 1
+      },
+      "h1": {
+        "buys": 37,
+        "sells": 23
+      },
+      "h6": {
+        "buys": 260,
+        "sells": 229
+      },
+      "h24": {
+        "buys": 1013,
+        "sells": 968
+      }
+    },
+    "volume": {
+      "h24": 663990.59,
+      "h6": 87381.94,
+      "h1": 3232.88,
+      "m5": 127.21
+    },
+    "priceChange": {
+      "m5": -0.05,
+      "h1": 0.18,
+      "h6": -0.14,
+      "h24": -0.73
+    },
+    "liquidity": {
+      "usd": 54739.3,
+      "base": 0.304,
+      "quote": 17.3397
+    },
+    "fdv": 8179586099,
+    "marketCap": 8179586099,
+    "pairCreatedAt": 1637526377000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xf239009a101b6b930a527deaab6961b6e7dec8a6",
+    "pairAddress": "0xF239009A101B6B930A527DEaaB6961b6E7deC8a6",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x6982508145454Ce325dDbE47a25d4ec3d2311933",
+      "name": "Pepe",
+      "symbol": "PEPE"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000001840",
+    "priceUsd": "0.000003593",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 2
+      },
+      "h24": {
+        "buys": 6,
+        "sells": 2
+      }
+    },
+    "volume": {
+      "h24": 132.97,
+      "h6": 20.32,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 0.41,
+      "h24": -0.55
+    },
+    "liquidity": {
+      "usd": 36603.65,
+      "base": 6913867281,
+      "quote": 6.02219
+    },
+    "fdv": 1486990868,
+    "marketCap": 1486990868,
+    "pairCreatedAt": 1681701395000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/ae001139fa1fcd24f8421d82caf72d8e06fabafab33b089c5d2e6d18039354e7?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/f558e07ff23d76a0a22f23e9e554bb513b79404163d185d5e79d96a5058004eb?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x6982508145454ce325ddbe47a25d4ec3d2311933?timestamp=1770869700000",
+      "websites": [
+        {
+          "url": "https://www.pepe.vip/",
+          "label": "Website"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://twitter.com/pepecoineth",
+          "type": "twitter"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "0xD9CE49caf7299DaF18ffFcB2b84a44fD33412509",
+    "url": "https://dexscreener.com/ethereum/0xab21798d88ee0854f99f1d148c1e59f238e561fe",
+    "pairAddress": "0xaB21798D88EE0854F99F1D148c1e59f238E561Fe",
+    "baseToken": {
+      "address": "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
+      "name": "SHIBA INU",
+      "symbol": "SHIB"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000003031",
+    "priceUsd": "0.000005871",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 8,
+        "sells": 4
+      }
+    },
+    "volume": {
+      "h24": 530.25,
+      "h6": 7.02,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 0.73,
+      "h24": -1.38
+    },
+    "liquidity": {
+      "usd": 28858.39,
+      "base": 1930407348,
+      "quote": 9.04769
+    },
+    "fdv": 5871190078,
+    "marketCap": 3459793146,
+    "pairCreatedAt": 1729786907000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "balancer",
+    "url": "https://dexscreener.com/ethereum/0xe99481dc77691d8e2456e5f3f61c1810adfc1503",
+    "pairAddress": "0xE99481DC77691d8E2456E5f3F61C1810adFC1503",
+    "baseToken": {
+      "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "name": "ChainLink Token",
+      "symbol": "LINK"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.004275",
+    "priceUsd": "8.26",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 5,
+        "sells": 3
+      }
+    },
+    "volume": {
+      "h24": 114.43,
+      "h6": 9,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": -1.99,
+      "h24": -3.08
+    },
+    "liquidity": {
+      "usd": 23119.03,
+      "base": 1398.8275,
+      "quote": 5.9813
+    },
+    "fdv": 8263712093,
+    "marketCap": 5851535321,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/af53a807c8fe1e69d36f70c5f5bc14bbdeaae67df61a343733fccdf5b8a78b33?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/3cd3f1fc303ca7b5b38c570810827da73cb4ac43332fbe7169258f6ddc28289c?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca?timestamp=1770870000000",
+      "websites": [
+        {
+          "url": "https://chain.link/",
+          "label": "Website"
+        },
+        {
+          "url": "https://docs.chain.link/",
+          "label": "Docs"
+        },
+        {
+          "url": "https://www.tiktok.com/@chainlink.official",
+          "label": "TikTok"
+        },
+        {
+          "url": "https://www.linkedin.com/company/chainlink-labs/",
+          "label": "LinkedIn"
+        },
+        {
+          "url": "https://www.youtube.com/chainlink",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/chainlinklabs/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://blog.chain.link/",
+          "label": "Chainlink Blog"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/chainlink",
+          "type": "twitter"
+        },
+        {
+          "url": "https://t.me/chainlinkofficial",
+          "type": "telegram"
+        },
+        {
+          "url": "https://discord.com/invite/chainlink",
+          "type": "discord"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "shibaswap",
+    "url": "https://dexscreener.com/ethereum/0xf15fd4dc6a1d3c0aa8bbab46db6400f53a49f737",
+    "pairAddress": "0xf15FD4DC6a1D3C0aA8bBAb46dB6400F53A49f737",
+    "baseToken": {
+      "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "name": "ChainLink Token",
+      "symbol": "LINK"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.004277",
+    "priceUsd": "8.41",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 3,
+        "sells": 2
+      },
+      "h24": {
+        "buys": 7,
+        "sells": 4
+      }
+    },
+    "volume": {
+      "h24": 66.57,
+      "h6": 23.43,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 3.61,
+      "h24": -0.29
+    },
+    "liquidity": {
+      "usd": 20758.29,
+      "base": 1233.881,
+      "quote": 5.2775
+    },
+    "fdv": 8411786601,
+    "marketCap": 5956386894,
+    "pairCreatedAt": 1625545347000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/af53a807c8fe1e69d36f70c5f5bc14bbdeaae67df61a343733fccdf5b8a78b33?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/3cd3f1fc303ca7b5b38c570810827da73cb4ac43332fbe7169258f6ddc28289c?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca?timestamp=1770870000000",
+      "websites": [
+        {
+          "url": "https://chain.link/",
+          "label": "Website"
+        },
+        {
+          "url": "https://docs.chain.link/",
+          "label": "Docs"
+        },
+        {
+          "url": "https://www.tiktok.com/@chainlink.official",
+          "label": "TikTok"
+        },
+        {
+          "url": "https://www.linkedin.com/company/chainlink-labs/",
+          "label": "LinkedIn"
+        },
+        {
+          "url": "https://www.youtube.com/chainlink",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/chainlinklabs/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://blog.chain.link/",
+          "label": "Chainlink Blog"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/chainlink",
+          "type": "twitter"
+        },
+        {
+          "url": "https://t.me/chainlinkofficial",
+          "type": "telegram"
+        },
+        {
+          "url": "https://discord.com/invite/chainlink",
+          "type": "discord"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x26aad2da94c59524ac0d93f6d6cbf9071d7086f2",
+    "pairAddress": "0x26aAd2da94C59524ac0D93F6D6Cbf9071d7086f2",
+    "labels": [
+      "v2"
+    ],
+    "baseToken": {
+      "address": "0x111111111117dC0aa78b770fA6A738034120C302",
+      "name": "1INCH Token",
+      "symbol": "1INCH"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004764",
+    "priceUsd": "0.09394",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 1,
+        "sells": 2
+      },
+      "h6": {
+        "buys": 6,
+        "sells": 7
+      },
+      "h24": {
+        "buys": 24,
+        "sells": 23
+      }
+    },
+    "volume": {
+      "h24": 558.73,
+      "h6": 71.31,
+      "h1": 15.74,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": 0.68,
+      "h6": -0.45,
+      "h24": -0.27
+    },
+    "liquidity": {
+      "usd": 16116.32,
+      "base": 85777,
+      "quote": 4.08671
+    },
+    "fdv": 140913586,
+    "marketCap": 132255428,
+    "pairCreatedAt": 1608856758000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xd35efae4097d005720608eaf37e42a5936c94b44",
+    "pairAddress": "0xd35EFAE4097d005720608Eaf37E42a5936C94B44",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x111111111117dC0aa78b770fA6A738034120C302",
+      "name": "1INCH Token",
+      "symbol": "1INCH"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004768",
+    "priceUsd": "0.09255",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 1
+      },
+      "h24": {
+        "buys": 4,
+        "sells": 5
+      }
+    },
+    "volume": {
+      "h24": 54.87,
+      "h6": 1.98,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": -2.28,
+      "h24": -0.86
+    },
+    "liquidity": {
+      "usd": 10865.52,
+      "base": 95667,
+      "quote": 1.03623
+    },
+    "fdv": 138826422,
+    "marketCap": 130296505,
+    "pairCreatedAt": 1620251862000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xb87b65dacc6171b3ca8c4a934601d0fcb6c61049",
+    "pairAddress": "0xB87b65Dacc6171B3ca8c4A934601d0FcB6c61049",
+    "labels": [
+      "v2"
+    ],
+    "baseToken": {
+      "address": "0xC18360217D8F7Ab5e7c516566761Ea12Ce7F9D72",
+      "name": "Ethereum Name Service",
+      "symbol": "ENS"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.002895",
+    "priceUsd": "5.68",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 3,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 13,
+        "sells": 5
+      }
+    },
+    "volume": {
+      "h24": 287.58,
+      "h6": 20.6,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 1,
+      "h24": 2.9
+    },
+    "liquidity": {
+      "usd": 8952.72,
+      "base": 787.4192,
+      "quote": 2.2802
+    },
+    "fdv": 568485181,
+    "marketCap": 217182292,
+    "pairCreatedAt": 1636461580000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "sushiswap",
+    "url": "https://dexscreener.com/ethereum/0x7f8f7dd53d1f3ac1052565e3ff451d7fe666a311",
+    "pairAddress": "0x7f8F7Dd53D1F3ac1052565e3ff451D7fE666a311",
+    "baseToken": {
+      "address": "0x7D1AfA7B718fb893dB30A3aBc0Cfc608AaCfeBB0",
+      "name": "Matic Token",
+      "symbol": "MATIC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004579",
+    "priceUsd": "0.09006",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 1
+      },
+      "h24": {
+        "buys": 11,
+        "sells": 11
+      }
+    },
+    "volume": {
+      "h24": 230.59,
+      "h6": 1.17,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 0.07,
+      "h24": -0.43
+    },
+    "liquidity": {
+      "usd": 7291.95,
+      "base": 40483,
+      "quote": 1.8539
+    },
+    "fdv": 898090917,
+    "marketCap": 172358631,
+    "pairCreatedAt": 1615905333000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "defiswap",
+    "url": "https://dexscreener.com/ethereum/0x8b59be2fc6fccc2256cc4841843a13ce29da16bd",
+    "pairAddress": "0x8B59bE2fC6Fccc2256Cc4841843A13ce29DA16bd",
+    "baseToken": {
+      "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "name": "ChainLink Token",
+      "symbol": "LINK"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.004271",
+    "priceUsd": "8.20",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 3,
+        "sells": 1
+      }
+    },
+    "volume": {
+      "h24": 11.07,
+      "h6": 0,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h24": -2.52
+    },
+    "liquidity": {
+      "usd": 5347.27,
+      "base": 325.9465,
+      "quote": 1.3922
+    },
+    "fdv": 8202690251,
+    "marketCap": 5808325749,
+    "pairCreatedAt": 1599818546000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/af53a807c8fe1e69d36f70c5f5bc14bbdeaae67df61a343733fccdf5b8a78b33?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/3cd3f1fc303ca7b5b38c570810827da73cb4ac43332fbe7169258f6ddc28289c?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca?timestamp=1770870000000",
+      "websites": [
+        {
+          "url": "https://chain.link/",
+          "label": "Website"
+        },
+        {
+          "url": "https://docs.chain.link/",
+          "label": "Docs"
+        },
+        {
+          "url": "https://www.tiktok.com/@chainlink.official",
+          "label": "TikTok"
+        },
+        {
+          "url": "https://www.linkedin.com/company/chainlink-labs/",
+          "label": "LinkedIn"
+        },
+        {
+          "url": "https://www.youtube.com/chainlink",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/chainlinklabs/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://blog.chain.link/",
+          "label": "Chainlink Blog"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/chainlink",
+          "type": "twitter"
+        },
+        {
+          "url": "https://t.me/chainlinkofficial",
+          "type": "telegram"
+        },
+        {
+          "url": "https://discord.com/invite/chainlink",
+          "type": "discord"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "balancer",
+    "url": "https://dexscreener.com/ethereum/0xa02e4b3d18d4e6b8d18ac421fbc3dfff8933c40a",
+    "pairAddress": "0xa02E4b3d18D4E6B8d18Ac421fBc3dfFF8933c40a",
+    "baseToken": {
+      "address": "0x7D1AfA7B718fb893dB30A3aBc0Cfc608AaCfeBB0",
+      "name": "Matic Token",
+      "symbol": "MATIC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004577",
+    "priceUsd": "0.08981",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 2
+      },
+      "h24": {
+        "buys": 5,
+        "sells": 7
+      }
+    },
+    "volume": {
+      "h24": 92.07,
+      "h6": 1.7,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": -0.78,
+      "h24": -0.43
+    },
+    "liquidity": {
+      "usd": 4556.03,
+      "base": 25362,
+      "quote": 1.1608
+    },
+    "fdv": 895652889,
+    "marketCap": 171890733
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "0x696708Db871B77355d6C2bE7290B27CF0Bb9B24b",
+    "url": "https://dexscreener.com/ethereum/0x9f1d5621896c4d075adcd327b0deba48007093cb",
+    "pairAddress": "0x9f1D5621896C4d075aDcD327B0Deba48007093cB",
+    "baseToken": {
+      "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "name": "ChainLink Token",
+      "symbol": "LINK"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.004267",
+    "priceUsd": "8.37",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 1,
+        "sells": 0
+      }
+    },
+    "volume": {
+      "h24": 6.09,
+      "h6": 6.09,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {},
+    "liquidity": {
+      "usd": 3991.78,
+      "base": 238.2691,
+      "quote": 1.01672
+    },
+    "fdv": 8376631571,
+    "marketCap": 5931493614,
+    "pairCreatedAt": 1607129216000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/af53a807c8fe1e69d36f70c5f5bc14bbdeaae67df61a343733fccdf5b8a78b33?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/3cd3f1fc303ca7b5b38c570810827da73cb4ac43332fbe7169258f6ddc28289c?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca?timestamp=1770870000000",
+      "websites": [
+        {
+          "url": "https://chain.link/",
+          "label": "Website"
+        },
+        {
+          "url": "https://docs.chain.link/",
+          "label": "Docs"
+        },
+        {
+          "url": "https://www.tiktok.com/@chainlink.official",
+          "label": "TikTok"
+        },
+        {
+          "url": "https://www.linkedin.com/company/chainlink-labs/",
+          "label": "LinkedIn"
+        },
+        {
+          "url": "https://www.youtube.com/chainlink",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/chainlinklabs/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://blog.chain.link/",
+          "label": "Chainlink Blog"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/chainlink",
+          "type": "twitter"
+        },
+        {
+          "url": "https://t.me/chainlinkofficial",
+          "type": "telegram"
+        },
+        {
+          "url": "https://discord.com/invite/chainlink",
+          "type": "discord"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "pancakeswap",
+    "url": "https://dexscreener.com/ethereum/0x3202acfd55232f3706aa81a4f18a98686b5e1d1b",
+    "pairAddress": "0x3202AcfD55232f3706aa81a4F18A98686B5e1d1B",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x6982508145454Ce325dDbE47a25d4ec3d2311933",
+      "name": "Pepe",
+      "symbol": "PEPE"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000001838",
+    "priceUsd": "0.000003613",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 2,
+        "sells": 1
+      }
+    },
+    "volume": {
+      "h24": 10.25,
+      "h6": 0,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h24": 0.95
+    },
+    "liquidity": {
+      "usd": 3484.73,
+      "base": 366561513,
+      "quote": 1.09903
+    },
+    "fdv": 1495221231,
+    "marketCap": 1495221231,
+    "pairCreatedAt": 1683021695000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/ae001139fa1fcd24f8421d82caf72d8e06fabafab33b089c5d2e6d18039354e7?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/f558e07ff23d76a0a22f23e9e554bb513b79404163d185d5e79d96a5058004eb?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x6982508145454ce325ddbe47a25d4ec3d2311933?timestamp=1770869700000",
+      "websites": [
+        {
+          "url": "https://www.pepe.vip/",
+          "label": "Website"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://twitter.com/pepecoineth",
+          "type": "twitter"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "0x5D8d3bbE66076e844C82B989F8430Fa92Cf67DBA",
+    "url": "https://dexscreener.com/ethereum/0x82b033df6165c1c01ba792233ee55ca1f3423b64",
+    "pairAddress": "0x82B033DF6165C1C01BA792233eE55CA1f3423b64",
+    "baseToken": {
+      "address": "0x111111111117dC0aa78b770fA6A738034120C302",
+      "name": "1INCH Token",
+      "symbol": "1INCH"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004794",
+    "priceUsd": "0.09365",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 1,
+        "sells": 1
+      }
+    },
+    "volume": {
+      "h24": 21.77,
+      "h6": 0,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h24": -2.18
+    },
+    "liquidity": {
+      "usd": 2835.31,
+      "base": 15136,
+      "quote": 0.7257
+    },
+    "fdv": 140485702,
+    "marketCap": 131853834,
+    "pairCreatedAt": 1614516557000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "sushiswap",
+    "url": "https://dexscreener.com/ethereum/0x24d3dd4a62e29770cf98810b09f89d3a90279e7a",
+    "pairAddress": "0x24D3dD4a62e29770cf98810b09F89D3A90279E7a",
+    "baseToken": {
+      "address": "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
+      "name": "SHIBA INU",
+      "symbol": "SHIB"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000003038",
+    "priceUsd": "0.000005897",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 6,
+        "sells": 4
+      }
+    },
+    "volume": {
+      "h24": 63.92,
+      "h6": 2.94,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 1.11,
+      "h24": -0.38
+    },
+    "liquidity": {
+      "usd": 1953.81,
+      "base": 165655816,
+      "quote": 0.5032
+    },
+    "fdv": 5896807850,
+    "marketCap": 3474889267,
+    "pairCreatedAt": 1619368908000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "sushiswap",
+    "url": "https://dexscreener.com/ethereum/0x86f518368e0d49d5916e2bd9eb162e9952b7b04d",
+    "pairAddress": "0x86f518368E0d49d5916e2BD9EB162E9952b7b04d",
+    "baseToken": {
+      "address": "0x111111111117dC0aa78b770fA6A738034120C302",
+      "name": "1INCH Token",
+      "symbol": "1INCH"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004783",
+    "priceUsd": "0.09408",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 2
+      },
+      "h24": {
+        "buys": 2,
+        "sells": 4
+      }
+    },
+    "volume": {
+      "h24": 20.66,
+      "h6": 0.97,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": 0.29,
+      "h24": 0.71
+    },
+    "liquidity": {
+      "usd": 1815.46,
+      "base": 9648.2802,
+      "quote": 0.4615
+    },
+    "fdv": 141123513,
+    "marketCap": 132452457,
+    "pairCreatedAt": 1608857992000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "0xF14421F0BCf9401d8930872C2d44d8e67e40529a",
+    "url": "https://dexscreener.com/ethereum/0xce9cdb8cac8a0c8bab3f99edfeddc644bf723f9c",
+    "pairAddress": "0xce9CDb8cac8a0c8BAB3F99EDFEDDc644Bf723f9C",
+    "baseToken": {
+      "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "name": "ChainLink Token",
+      "symbol": "LINK"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.004267",
+    "priceUsd": "8.37",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 2,
+        "sells": 0
+      }
+    },
+    "volume": {
+      "h24": 4.35,
+      "h6": 3.04,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": -1.19,
+      "h24": -1.19
+    },
+    "liquidity": {
+      "usd": 1572.89,
+      "base": 93.8698,
+      "quote": 0.4006
+    },
+    "fdv": 8378056656,
+    "marketCap": 5932502718,
+    "pairCreatedAt": 1601284158000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/af53a807c8fe1e69d36f70c5f5bc14bbdeaae67df61a343733fccdf5b8a78b33?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/3cd3f1fc303ca7b5b38c570810827da73cb4ac43332fbe7169258f6ddc28289c?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca?timestamp=1770870000000",
+      "websites": [
+        {
+          "url": "https://chain.link/",
+          "label": "Website"
+        },
+        {
+          "url": "https://docs.chain.link/",
+          "label": "Docs"
+        },
+        {
+          "url": "https://www.tiktok.com/@chainlink.official",
+          "label": "TikTok"
+        },
+        {
+          "url": "https://www.linkedin.com/company/chainlink-labs/",
+          "label": "LinkedIn"
+        },
+        {
+          "url": "https://www.youtube.com/chainlink",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/chainlinklabs/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://blog.chain.link/",
+          "label": "Chainlink Blog"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/chainlink",
+          "type": "twitter"
+        },
+        {
+          "url": "https://t.me/chainlinkofficial",
+          "type": "telegram"
+        },
+        {
+          "url": "https://discord.com/invite/chainlink",
+          "type": "discord"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x94e4b2e24523cf9b3e631a6943c346df9687c723",
+    "pairAddress": "0x94E4b2E24523CF9B3e631A6943C346dF9687c723",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
+      "name": "SHIBA INU",
+      "symbol": "SHIB"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.000000003038",
+    "priceUsd": "0.000005973",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 6,
+        "sells": 5
+      },
+      "h24": {
+        "buys": 16,
+        "sells": 12
+      }
+    },
+    "volume": {
+      "h24": 160.1,
+      "h6": 92.78,
+      "h1": 1.19,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": 1.52,
+      "h6": 1.68,
+      "h24": 0.16
+    },
+    "liquidity": {
+      "usd": 1313.9,
+      "base": 143786875,
+      "quote": 0.2314
+    },
+    "fdv": 5972824158,
+    "marketCap": 3519684392,
+    "pairCreatedAt": 1620434555000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0xe3baa96ad46457d9e6cdd4e32abc11e2c124ec49",
+    "pairAddress": "0xe3baA96aD46457d9e6cDD4e32ABC11e2C124eC49",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x7D1AfA7B718fb893dB30A3aBc0Cfc608AaCfeBB0",
+      "name": "Matic Token",
+      "symbol": "MATIC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004569",
+    "priceUsd": "0.08990",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 2,
+        "sells": 3
+      },
+      "h24": {
+        "buys": 10,
+        "sells": 9
+      }
+    },
+    "volume": {
+      "h24": 30.08,
+      "h6": 2.43,
+      "h1": 0.09,
+      "m5": 0
+    },
+    "priceChange": {
+      "h1": 0.07,
+      "h6": -0.37,
+      "h24": -0.88
+    },
+    "liquidity": {
+      "usd": 1263.4,
+      "base": 6967.2444,
+      "quote": 0.3237
+    },
+    "fdv": 896479944,
+    "marketCap": 172049459,
+    "pairCreatedAt": 1623676081000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "uniswap",
+    "url": "https://dexscreener.com/ethereum/0x99c7550be72f05ec31c446cd536f8a29c89fdb77",
+    "pairAddress": "0x99C7550be72F05ec31c446cD536F8a29C89fdB77",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x7D1AfA7B718fb893dB30A3aBc0Cfc608AaCfeBB0",
+      "name": "Matic Token",
+      "symbol": "MATIC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004562",
+    "priceUsd": "0.08890",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 0,
+        "sells": 1
+      }
+    },
+    "volume": {
+      "h24": 0.53,
+      "h6": 0,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {},
+    "liquidity": {
+      "usd": 1173.56,
+      "base": 5454.2227,
+      "quote": 0.3533
+    },
+    "fdv": 886598664,
+    "marketCap": 170153076,
+    "pairCreatedAt": 1620258396000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "shibaswap",
+    "url": "https://dexscreener.com/ethereum/0xbb6d133d7f36705ea058cfd706082aa382f23de9",
+    "pairAddress": "0xbB6D133d7f36705EA058cFd706082Aa382f23De9",
+    "baseToken": {
+      "address": "0x7D1AfA7B718fb893dB30A3aBc0Cfc608AaCfeBB0",
+      "name": "Matic Token",
+      "symbol": "MATIC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004573",
+    "priceUsd": "0.08881",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 2,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 4,
+        "sells": 2
+      }
+    },
+    "volume": {
+      "h24": 7.65,
+      "h6": 1.04,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": -1.27,
+      "h24": 0.03
+    },
+    "liquidity": {
+      "usd": 1078.29,
+      "base": 6070.1528,
+      "quote": 0.2776
+    },
+    "fdv": 885702234,
+    "marketCap": 169981036,
+    "pairCreatedAt": 1625584647000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "sushiswap",
+    "url": "https://dexscreener.com/ethereum/0xd60a872163a6a9c7b157da621768c8c065778432",
+    "pairAddress": "0xD60A872163A6A9C7b157dA621768c8C065778432",
+    "labels": [
+      "v3"
+    ],
+    "baseToken": {
+      "address": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "name": "ChainLink Token",
+      "symbol": "LINK"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.004273",
+    "priceUsd": "8.29",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 4,
+        "sells": 1
+      }
+    },
+    "volume": {
+      "h24": 5.63,
+      "h6": 1.52,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": -0.26,
+      "h24": -1.44
+    },
+    "liquidity": {
+      "usd": 1068.6,
+      "base": 64.4373,
+      "quote": 0.2753
+    },
+    "fdv": 8292271231,
+    "marketCap": 5871758050,
+    "pairCreatedAt": 1693333307000,
+    "info": {
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/af53a807c8fe1e69d36f70c5f5bc14bbdeaae67df61a343733fccdf5b8a78b33?width=800&height=800&quality=90",
+      "header": "https://cdn.dexscreener.com/cms/images/3cd3f1fc303ca7b5b38c570810827da73cb4ac43332fbe7169258f6ddc28289c?width=1500&height=500&quality=90",
+      "openGraph": "https://cdn.dexscreener.com/token-images/og/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca?timestamp=1770870000000",
+      "websites": [
+        {
+          "url": "https://chain.link/",
+          "label": "Website"
+        },
+        {
+          "url": "https://docs.chain.link/",
+          "label": "Docs"
+        },
+        {
+          "url": "https://www.tiktok.com/@chainlink.official",
+          "label": "TikTok"
+        },
+        {
+          "url": "https://www.linkedin.com/company/chainlink-labs/",
+          "label": "LinkedIn"
+        },
+        {
+          "url": "https://www.youtube.com/chainlink",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/chainlinklabs/",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://blog.chain.link/",
+          "label": "Chainlink Blog"
+        }
+      ],
+      "socials": [
+        {
+          "url": "https://x.com/chainlink",
+          "type": "twitter"
+        },
+        {
+          "url": "https://t.me/chainlinkofficial",
+          "type": "telegram"
+        },
+        {
+          "url": "https://discord.com/invite/chainlink",
+          "type": "discord"
+        }
+      ]
+    }
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "curve",
+    "url": "https://dexscreener.com/ethereum/0x6bfe880ed1d639bf80167b93cc9c56a39c1ba2dc",
+    "pairAddress": "0x6bfE880Ed1d639bF80167b93cc9c56a39C1Ba2dC",
+    "baseToken": {
+      "address": "0x7D1AfA7B718fb893dB30A3aBc0Cfc608AaCfeBB0",
+      "name": "Matic Token",
+      "symbol": "MATIC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004574",
+    "priceUsd": "0.08879",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 1,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 3,
+        "sells": 2
+      }
+    },
+    "volume": {
+      "h24": 13.79,
+      "h6": 1.15,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {
+      "h6": -1.04,
+      "h24": -0.16
+    },
+    "liquidity": {
+      "usd": 387.7,
+      "base": 2161.9309,
+      "quote": 0.1008
+    },
+    "fdv": 887979868,
+    "marketCap": 169940141,
+    "pairCreatedAt": 1670363987000
+  },
+  {
+    "chainId": "ethereum",
+    "dexId": "0xfB1Eb9a45Feb7269f3277233AF513482Bc04Ea63",
+    "url": "https://dexscreener.com/ethereum/0x6252cfe3fcf2caa9b06c6cd6496b88b0f336b016",
+    "pairAddress": "0x6252cfE3Fcf2CAA9B06c6Cd6496B88b0f336b016",
+    "baseToken": {
+      "address": "0x7D1AfA7B718fb893dB30A3aBc0Cfc608AaCfeBB0",
+      "name": "Matic Token",
+      "symbol": "MATIC"
+    },
+    "quoteToken": {
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "name": "Wrapped Ether",
+      "symbol": "WETH"
+    },
+    "priceNative": "0.00004593",
+    "priceUsd": "0.09079",
+    "txns": {
+      "m5": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h1": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h6": {
+        "buys": 0,
+        "sells": 0
+      },
+      "h24": {
+        "buys": 0,
+        "sells": 1
+      }
+    },
+    "volume": {
+      "h24": 0.09,
+      "h6": 0,
+      "h1": 0,
+      "m5": 0
+    },
+    "priceChange": {},
+    "liquidity": {
+      "usd": 7.22,
+      "base": 39.7739,
+      "quote": 0.001826
+    },
+    "fdv": 905359372,
+    "marketCap": 173753569,
+    "pairCreatedAt": 1681631171000
+  }
+]

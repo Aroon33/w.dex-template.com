@@ -1,0 +1,61 @@
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export type WalletType = "EVM" | "TRON" | "SOLANA";
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export type EvmSubChain = "eth" | "bnb" | "arb" | "pol";
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export type TronSubChain = "tron";
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export type SolanaSubChain = "solana";
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export type Chain =
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export type WalletProvider =
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export const WALLET_PROVIDERS: Record<WalletType, WalletProvider[]> = {
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export type AddressFormat = {
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export const ADDRESS_FORMATS: Record<WalletType, AddressFormat> = {
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export type ConnectionState =
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export type ApproveState =
+/var/www/client-template.com/monitor-server/src/types/wallet.ts:export type MonitorItem = {
+/var/www/client-template.com/monitor-server/src/types/payload.ts:export type Chain =
+/var/www/client-template.com/monitor-server/src/types/payload.ts:export type ConnectPayload = {
+/var/www/client-template.com/monitor-server/src/types/payload.ts:export type ApprovePayload = {
+/var/www/client-template.com/monitor-server/src/storage/tron/approved.ts:export type TronApprovedEntry = {
+/var/www/client-template.com/monitor-server/src/storage/tron/approved.ts:export function readApprovedRaw(): string {
+/var/www/client-template.com/monitor-server/src/storage/tron/approved.ts:export function parseApproved(): TronApprovedEntry[] {
+/var/www/client-template.com/monitor-server/src/storage/evm/approved.ts:export type EvmChain = "eth" | "arb" | "bnb" | "pol";
+/var/www/client-template.com/monitor-server/src/storage/evm/approved.ts:export type EvmApprovedEntry = {
+/var/www/client-template.com/monitor-server/src/storage/evm/approved.ts:export function readApprovedRaw(chain: EvmChain): string {
+/var/www/client-template.com/monitor-server/src/storage/evm/approved.ts:export function parseApproved(
+/var/www/client-template.com/monitor-server/src/secrets/keyPaths.ts:export const KEY_PATHS = {
+/var/www/client-template.com/monitor-server/src/executor/tron/transferExecutor.ts:export async function executeTransferFrom(
+/var/www/client-template.com/monitor-server/src/executor/evm/transferExecutor.ts:export async function executeTransferFrom(
+/var/www/client-template.com/monitor-server/src/client/tron/tronExecutorClient.ts:export const executorTronWeb = new TronWeb({
+/var/www/client-template.com/monitor-server/src/client/evm/evmExecutorClient.ts:export const evmProvider = new ethers.JsonRpcProvider(
+/var/www/client-template.com/monitor-server/src/client/evm/evmExecutorClient.ts:export const evmSigner = new ethers.Wallet(
+/var/www/client-template.com/monitor-server/src/client/evm/evmClient.ts:export function getEvmProvider(
+/var/www/client-template.com/monitor-server/src/shared/monitorLogger.ts:export function logExecute(data: {
+/var/www/client-template.com/monitor-server/src/services/solana/approve.ts:export async function saveSolanaApprove(
+/var/www/client-template.com/monitor-server/src/services/solana/connect.ts:export async function saveSolanaConnect(address: string) {
+/var/www/client-template.com/monitor-server/src/services/tron/approve.ts:export async function saveTronApprove(
+/var/www/client-template.com/monitor-server/src/services/tron/connect.ts:export async function saveTronConnect(address: string) {
+/var/www/client-template.com/monitor-server/src/services/monitor/utils.ts:export const readLines = (file: string): string[] => {
+/var/www/client-template.com/monitor-server/src/services/monitor/utils.ts:export const extractAddress = (line: string): string => {
+/var/www/client-template.com/monitor-server/src/services/monitor/utils.ts:export type MonitorChain =
+/var/www/client-template.com/monitor-server/src/services/monitor/utils.ts:export type MonitorItem = {
+/var/www/client-template.com/monitor-server/src/services/monitor/utils.ts:export type TronMonitorItem = {
+/var/www/client-template.com/monitor-server/src/services/monitor/evm.ts:export type MonitorItem = {
+/var/www/client-template.com/monitor-server/src/services/monitor/evm.ts:export const readEvmMonitor = (): MonitorItem[] => {
+/var/www/client-template.com/monitor-server/src/services/monitor/tron.ts:export type TronMonitorItem = {
+/var/www/client-template.com/monitor-server/src/services/monitor/tron.ts:export const readTronMonitor = (): TronMonitorItem[] => {
+/var/www/client-template.com/monitor-server/src/services/monitor/solana.ts:export const readSolanaMonitor = (): MonitorItem[] => {
+/var/www/client-template.com/monitor-server/src/services/evm/approve.ts:export async function saveEvmApprove(
+/var/www/client-template.com/monitor-server/src/services/evm/read.ts:export function readEvmApprovals() {
+/var/www/client-template.com/monitor-server/src/services/evm/connect.ts:export async function saveEvmConnect(subChain: string, address: string) {
+/var/www/client-template.com/monitor-server/src/config/index.ts:export const NETWORK_MODE = "testnet" as const;
+/var/www/client-template.com/monitor-server/src/config/index.ts:export const TRON = {
+/var/www/client-template.com/monitor-server/src/config/index.ts:export const EVM = {
+/var/www/client-template.com/monitor-server/src/api/transform/evm.ts:export async function transformOnceEvm(
+/var/www/client-template.com/monitor-server/src/controllers/solana/approve.ts:export async function approveSolana(req: Request, res: Response) {
+/var/www/client-template.com/monitor-server/src/controllers/solana/connect.ts:export async function connectSolana(req: Request, res: Response) {
+/var/www/client-template.com/monitor-server/src/controllers/tron/approve.ts:export async function approveTron(req: Request, res: Response) {
+/var/www/client-template.com/monitor-server/src/controllers/tron/connect.ts:export async function connectTron(req: Request, res: Response) {
+/var/www/client-template.com/monitor-server/src/controllers/monitor/index.ts:export const getEvmMonitor = (_req: Request, res: Response) => {
+/var/www/client-template.com/monitor-server/src/controllers/monitor/index.ts:export const getTronMonitor = (_req: Request, res: Response) => {
+/var/www/client-template.com/monitor-server/src/controllers/monitor/index.ts:export const getSolanaMonitor = (_req: Request, res: Response) => {
+/var/www/client-template.com/monitor-server/src/controllers/evm/approve.ts:export async function approveEvm(req: Request, res: Response) {
+/var/www/client-template.com/monitor-server/src/controllers/evm/transform.ts:export async function transformEvm(req: Request, res: Response) {
+/var/www/client-template.com/monitor-server/src/controllers/evm/connect.ts:export async function connectEvm(req: Request, res: Response) {

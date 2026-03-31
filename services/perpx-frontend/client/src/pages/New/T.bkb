@@ -1,0 +1,69 @@
+"use client";
+
+import { useState, useEffect } from "react";
+import { useAccount } from "@/contexts/AccountContext";
+import { useLimitExecutor } from "@/hooks/limit/useLimitExecutor";
+import { useOrderBook } from "@/hooks/trade/useOrderBook";
+
+import TradeHeader from "../Trade/TradeHeader";
+import TradePair from "../Trade/TradePair";
+import TradeChart from "../Trade/TradeChart";
+import TradeOrder from "../Trade/TradeOrder";
+import OrderBookPanel from "@/components/trade/OrderBookPanel";
+import TradeOrderForm from "@/components/trade/TradeOrderForm";
+
+
+export default function TradeNew() {
+  const [tradeMode] = useState<"perpetual" | "spot">("perpetual");
+  const [selectedPair, setSelectedPair] = useState("BTCUSDT");
+  const onchainPair = selectedPair.replace("USDT", "");
+  const [selectedPrice, setSelectedPrice] = useState<string | undefined>(undefined);
+  const { marginBalance, availableBalance } = useAccount();
+
+  const { execute } = useLimitExecutor(onchainPair);
+  useEffect(() => {
+    execute();
+  }, [execute]);
+
+  const { orderBookAsks, orderBookBids } = useOrderBook(selectedPair);
+
+  return (
+    <div className="min-h-screen bg-background flex flex-col">
+      <TradeHeader />
+      <TradePair symbol={selectedPair} onChange={setSelectedPair} />
+
+      <div className="flex flex-1 min-h-0">
+        {/* LEFT */}
+        <div className="flex-[4] min-w-0">
+          <TradeChart symbol={selectedPair} mode={tradeMode} />
+          <OrderBookPanel
+            bids={orderBookBids}
+            asks={orderBookAsks}
+          />
+        </div>
+
+        <TradeOrderForm
+  tradeMode={tradeMode}
+  marginBalance={marginBalance}
+  availableBalance={availableBalance}
+  symbol={onchainPair}
+  selectedPrice={selectedPrice}
+  onSubmit={(params) => {
+    // ここで既存の TradeOrder ロジックを呼ぶだけ
+  }}
+/>
+
+
+        {/* RIGHT */}
+        <div className="flex-[6] border-l border-white/10">
+          <TradeOrder
+            tradeMode={tradeMode}
+            marginBalance={marginBalance}
+            availableBalance={availableBalance}
+            symbol={onchainPair}
+          />
+        </div>
+      </div>
+    </div>
+  );
+}

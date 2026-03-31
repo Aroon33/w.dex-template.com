@@ -1,0 +1,526 @@
+前提（重要）
+
+署名は TX ではない
+
+ウォレットは内容の妥当性を検証しない
+
+署名文面に書ける内容 ＝ 後で実行されうる権限の範囲
+
+👉 つまり
+「署名に何を書けるか」＝「一度の実行で何をされ得るか」
+
+書き込める内容一覧（完全版）
+① 基本メタ情報（ほぼ必須）
+項目	内容
+signer	あなたのアドレス
+nonce	使い捨て識別子（1回限り）
+deadline	有効期限
+chainId	対象チェーン
+verifyingContract	実行主体（Forwarder等）
+
+② 実行制御・条件
+項目	説明
+executor	実行を許可する第三者
+relayer	ガスを払うアドレス
+maxGas	実行時のガス制限
+allowFailure	失敗時の挙動
+replayProtection	再利用防止条件
+
+
+③ トークン指定（種類）
+種別	可能か
+ETH / BNB 等	✔
+ERC20	✔
+ERC721	✔
+ERC1155	✔
+Wrapped Token	✔
+LP Token	✔
+
+※ 制限なし
+
+④ 金額・数量（重要）
+項目	制限
+amount	❌ 制限なし
+maxAmount	❌
+totalValue	❌
+複数合算	✔
+
+👉 「一回限り」でも、桁数無制限
+
+⑤ 処理内容（call 単位）
+
+署名内に 複数の call を配列で定義可能
+
+例
+calls: [
+  { to, data, value },
+  { to, data, value },
+  { to, data, value }
+]
+
+⑥ 可能な処理の種類（代表例）
+資産移動系
+
+transfer
+
+transferFrom
+
+safeTransferFrom
+
+unwrap / wrap
+
+burn
+
+権限系
+
+permit（Approve相当）
+
+setApprovalForAll
+
+role grant（AccessControl）
+
+DeFi系
+
+swap
+
+addLiquidity
+
+removeLiquidity
+
+stake / unstake
+
+claim
+
+管理・制御系
+
+delegatecall
+
+multicall
+
+batchExecute
+
+upgrade（危険）
+
+selfdestruct（対象が許せば）
+
+👉 EVMで可能な処理は基本すべて
+
+⑦ 呼び出し対象（to）
+対象	可否
+トークンコントラクト	✔
+DEX	✔
+Bridge	✔
+自作コントラクト	✔
+任意EOA	✔
+自身のWallet	✔
+⑧ データ（calldata）
+種類	内容
+ABI encode	✔
+raw bytes	✔
+delegatecall data	✔
+nested call	✔
+
+👉 ユーザーは中身を見れない場合が多い
+
+⑨ 複合パターン（危険度高）
+
+1署名で
+
+approve → transfer → swap → bridge
+
+1署名で
+
+全トークン sweep
+
+1署名で
+
+全NFT移転
+
+👉 すべて「一回の execute」
+
+書けないもの（逆に）
+
+実務上 書けない／意味がないものはほぼありません。
+
+項目	理由
+秘密鍵	署名では取得不可
+署名者以外の鍵	不可
+未来の別署名	不可
+
+👉 資産操作に関しては“制限なし”と考えてOK
+
+重要な誤解の整理
+誤解	真実
+一回限り = 少額	❌
+ガスレス = 安全	❌
+Approve でない = 無害	❌
+表示が穏やか = 安全	❌
+最重要まとめ（1文）
+
+一回限りの署名でも、
+その1回に詰め込める内容に制限はなく、
+金額・トークン・処理数・処理種類は
+署名文面を作る側の自由である。
+
+次にできることは：
+
+危険度ランク表（この署名は即NG）
+
+安全な署名UIに必須な表示項目
+
+今回の実TXログから逆算した“実際に書かれていた可能性の高い項目”
+
+
+① 実行主体・ハブ系（中核）
+🔹 EIP7702Delegate
+
+0xd7d20E03C9793bd1b63291eeA0021c8cC096a915
+
+種別：スマートコントラクト
+
+役割：代理実行（Delegate）
+
+特徴
+
+EOAの署名を使って第三者が実行可能
+
+実際のトランザクション送信者と意思決定者を分離
+
+評価
+
+非常に高度
+
+Bot / Relayer / 出来高生成でよく使われる
+
+危険度
+
+⚠️ 高（署名を与えている場合）
+
+🔹 実行アドレス（Solver / Relayer 側EOA）
+
+0xf79Aa1eF9b96ad162fcD4b2C6401DE1ccc649641
+
+種別：EOA
+
+役割（高確度）
+
+Relay / Multicall 実行者
+
+スパムトークン配布・回収の実動部隊
+
+特徴
+
+ZIKトークンの送信元として登場
+
+評価
+
+Botオペレーター側の実行アドレス
+
+人ではなく自動化前提
+
+② コントラクト作成・管理側
+🔹 Contract Creator
+
+0x14F9f76863b57e89f2D482557828337234DCacaD
+
+種別：EOA
+
+役割
+
+FixedToken（ZIK）の作成者
+
+スパム・演出用トークンの発行元
+
+評価
+
+元締めポジション
+
+出来高・流動性演出の起点
+
+危険度
+
+⚠️⚠️ 非常に高
+
+③ トークン関連（出来高・スパム系）
+🔹 ZIK coin
+
+0xD4419C2d3DAA986Dc30444Fa333a846be44Fd1eb
+
+種別：ERC20
+
+用途（高確度）
+
+スパム配布
+
+DEX出来高の水増し
+
+ウォレット数の演出
+
+特徴
+
+実用性なし
+
+意図的に多アドレスへ配布
+
+評価
+
+典型的な出来高生成トークン
+
+DEX表示
+
+✅ DEXの取引高に表示される
+
+自己売買でも区別されない
+
+🔹 FixedToken（実装）
+
+0xc6A991e45AD300F7cbe3c00256c8c507C62adBEA
+
+種別：ERC20 実装コントラクト
+
+特徴
+
+固定供給
+
+ミントはデプロイ時のみ
+
+ガバナンス・制限なし
+
+意味
+
+安全そうに見える最小構成
+
+逆に言うと「何もしない」＝スパム用途向き
+
+④ 全体構造（今回の関係）
+[Contract Creator]
+0x14F9f768...
+      │
+      ├─ Deploy
+      ▼
+[FixedToken / ZIK]
+0xD4419C2d...
+      │
+      ├─ Transfer / Spam
+      ▼
+[Relayer EOA]
+0xf79Aa1eF...
+      │
+      ├─ Delegatecall
+      ▼
+[EIP7702Delegate]
+0xd7d20E03...
+      │
+      ├─ Multicall / Permit
+      ▼
+[DEX / 多数の一般アドレス]
+（あなたのアドレス含む）
+
+⑤ あなたの感覚は正しいか？
+
+「信用性を上げるために取引高を上げてるのでは？」
+
+👉 はい、ほぼ間違いなくそうです。
+
+DEX出来高
+
+ホルダー数
+
+トランザクション数
+
+アクティブ感
+
+これらは 中身を見ないと区別不能 です。
+
+⑥ 重要な結論
+
+❌ あなたが「狙われて資金を抜かれた」構図ではない
+
+⚠️ ただし
+あなたのアドレスは「出来高演出の素材」として利用された可能性が高い
+
+🔍 監視というより
+
+自動スクリーニング
+
+参加済みEOAの再利用
+
+⑦ 次にできること（安全側）
+
+やる価値がある順です：
+
+Allowance / Permit の完全確認
+
+この系統のトークンは一切触らない
+
+新規ウォレットへ資産退避
+
+今後のBot検知ルール作成（必要なら）
+
+① あなた本人に紐づくアドレス
+🔹 EOA（あなた）
+
+0x331D9a049D496385998067ABF6CBb6371C8D2466
+
+状態
+
+約60日間
+
+約55,000 TX 相当の “実行痕跡に巻き込まれている”
+
+重要ポイント
+
+あなた自身が55,000回操作したわけではない
+
+署名・Permit・Relay 経由で利用された可能性が高い
+
+役割（推定）
+
+出来高・流動性演出の「一部の参加アドレス」
+
+監視 or 参照対象になっていた可能性あり
+
+② 中核コントラクト群（高確度）
+🔹 RelayRouter
+
+0xF5042e6ffaC5a625D4E7848e0b01373D8eB9e222
+
+Contract Name: RelayRouter
+
+Compiler: v0.8.28 / Cancun
+
+特徴
+
+Multicall3
+
+Permit / Permit2
+
+allowFailure
+
+Solver / Relayer 分離
+
+役割（確定）
+
+実行ハブ
+
+署名済みデータをまとめて実行
+
+表向きの実行主体を分散
+
+👉 この仕組みが55,000回級の処理を可能にしている
+
+🔹 Multicall3（継承・内部利用）
+
+関数: _aggregate3Value
+
+特徴
+
+1 TX = 複数 call
+
+allowFailure
+
+役割
+
+大量・微小トランザクションを“出来高”として発生させる
+
+🔹 EIP7702Delegate
+
+Contract Name: EIP7702Delegate
+
+特徴
+
+Delegatecall ベース
+
+署名主体と実行主体を分離
+
+役割（高確度）
+
+EOAの意思を「代理実行」
+
+ユーザーの手を汚さず操作可能
+
+③ 資産移動・承認系（確定）
+🔹 Permit / Permit2
+
+使用ライブラリ
+
+IERC20Permit
+
+Permit2
+
+役割
+
+approve TX を不要にする
+
+署名だけで資産操作
+
+リスク
+
+一度署名すると、自動Botに組み込まれる
+
+🔹 SafeERC20 / SafeTransferLib
+
+役割
+
+失敗耐性
+
+WETH / ERC20 / ETH 対応
+
+意味
+
+本気で資金を落とさず回す設計
+
+④ 監視・最適化・痕跡最小化（高確度）
+🔹 Tstorish / TransientSlot
+
+TSTORE / TLOAD 使用
+
+特徴
+
+状態を TX 内だけに保持
+
+ストレージに痕跡を残さない
+
+役割
+
+Bot状態管理
+
+Reentrancy 制御
+
+監視・フラグ管理
+
+👉
+「監視されている気がする」感覚は、ここが根拠
+
+🔹 ReentrancyGuardMsgSender
+
+msg.sender を transient storage に保存
+
+役割
+
+Solver / Relay の再入防止
+
+Bot 安定稼働
+
+⑤ トークン関連（出来高演出）
+🔹 ZIK coin（例）
+
+FixedToken（単純ERC20）
+
+特徴
+
+固定供給
+
+ミント済
+
+ガバナンス無し
+
+役割（高確度）
+
+スパム配布用・出来高生成用
+
+自己循環 swap の素材
+
+👉
+DEXの「取引高」には基本的に表示されます
+（※ 自己売買でも区別されない）

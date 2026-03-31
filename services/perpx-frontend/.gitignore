@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+
+# env
+.env
+.env.*
+*.env
+
+# logs
+*.log
+
+# OS / editor
+.DS_Store
+*.swp
+
+# lock（どっちか使う）
+# package-lock.json
+# pnpm-lock.yaml

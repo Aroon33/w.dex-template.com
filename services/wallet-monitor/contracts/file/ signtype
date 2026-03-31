@@ -1,0 +1,151 @@
+結論（先に）
+
+書き方は EIP-712 の「Domain / Types / Message」3点セットで定義します。
+制限は 型（type）だけで、意味・強さ・被害規模の制限はありません。
+
+1) 全体の定義フォーマット（固定）
+{
+  "domain": { ... },
+  "types": { ... },
+  "primaryType": "X",
+  "message": { ... }
+}
+
+
+domain：どのアプリ・どのチェーン・どのコントラクト用か
+
+types：署名するデータの“型定義”
+
+primaryType：messageのトップ型名
+
+message：実際に許可・条件として署名する中身
+
+2) Domain の定義（必須・安全柵）
+{
+  "name": "AppName",
+  "version": "1",
+  "chainId": 11155111,
+  "verifyingContract": "0xForwarder..."
+}
+
+
+意味
+
+chainId：別チェーン流用防止
+
+verifyingContract：このコントラクト専用に縛る（超重要）
+
+※ ここが緩いと、署名の横流し再利用が起きやすい。
+
+3) Types の定義（書き方の核）
+最低限の必須型
+{
+  "EIP712Domain": [
+    { "name": "name", "type": "string" },
+    { "name": "version", "type": "string" },
+    { "name": "chainId", "type": "uint256" },
+    { "name": "verifyingContract", "type": "address" }
+  ],
+  "Execute": [
+    { "name": "from", "type": "address" },
+    { "name": "nonce", "type": "uint256" },
+    { "name": "deadline", "type": "uint256" },
+    { "name": "calls", "type": "Call[]" }
+  ],
+  "Call": [
+    { "name": "to", "type": "address" },
+    { "name": "value", "type": "uint256" },
+    { "name": "data", "type": "bytes" }
+  ]
+}
+
+
+ポイント
+
+配列（Call[]）が使える → 1署名で複数処理
+
+bytes が使える → 任意の calldata を詰められる
+
+4) Message の定義（被害規模が決まる）
+{
+  "from": "0xYourAddress",
+  "nonce": 123,
+  "deadline": 1700000000,
+  "calls": [
+    {
+      "to": "0xTokenA",
+      "value": "0",
+      "data": "0xa9059cbb..."   // transfer(...)
+    },
+    {
+      "to": "0xTokenB",
+      "value": "0",
+      "data": "0xa9059cbb..."
+    },
+    {
+      "to": "0xReceiver",
+      "value": "1000000000000000",
+      "data": "0x"
+    }
+  ]
+}
+
+
+意味（日本語）
+
+「この署名者が、この nonce と期限で、
+この複数の call を 1回だけ 実行することを許可する」
+
+5) 型で“何が書けるか”の対応表
+type	書けるもの
+address	任意アドレス
+uint256	金額・数量（上限なし）
+bytes	任意の calldata（最危険）
+string	表示用メモ
+bool	条件フラグ
+struct[]	複数処理
+
+制限は型だけ。
+意味（安全/危険）は型では止まらない。
+
+6) 最小テンプレ（これが“書き方の定義”）
+{
+  "domain": { "name": "App", "version": "1", "chainId": 11155111, "verifyingContract": "0xFWD" },
+  "types": {
+    "EIP712Domain": [...],
+    "Execute": [...],
+    "Call": [...]
+  },
+  "primaryType": "Execute",
+  "message": {
+    "from": "0xYou",
+    "nonce": 1,
+    "deadline": 1700000000,
+    "calls": [ ... ]
+  }
+}
+
+7) 危険/安全の分かれ目（定義の観点）
+危険な定義
+
+bytes data が 抽象的
+
+calls の中身が UIに表示されない
+
+verifyingContract が 0x0
+
+nonce / deadline がない
+
+比較的安全な定義
+
+call を 意味単位で分解（amount, token を明示）
+
+上限（maxAmount）を型として入れる
+
+署名対象コントラクトを 強く固定
+
+8) 一文でまとめ
+
+EIP-712 の書き方は
+「Domainで縛り、Typesで形を決め、Messageで実害が決まる」。
+型は制限にならず、定義の仕方次第で被害は無制限になる。

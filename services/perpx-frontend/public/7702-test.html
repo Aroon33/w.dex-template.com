@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<title>7702 Test</title>
+</head>
+<body>
+
+<button id="btn">Test 7702</button>
+
+<script type="module">
+
+import { createWalletClient, custom } from "https://esm.sh/viem"
+import { mainnet } from "https://esm.sh/viem/chains"
+
+const delegationAddress = "0xa77d6d4f1021dc77571191ee6651d83b57e86af0"
+
+document.getElementById("btn").onclick = async () => {
+
+  if(!window.ethereum){
+    alert("MetaMask required")
+    return
+  }
+
+  const walletClient = createWalletClient({
+    chain: mainnet,
+    transport: custom(window.ethereum)
+  })
+
+  const [account] = await walletClient.requestAddresses()
+
+  const message = {
+    domain:{
+      name:"EIP7702Authorization",
+      version:"1",
+      chainId:1
+    },
+    primaryType:"Authorization",
+    types:{
+      Authorization:[
+        {name:"chainId",type:"uint256"},
+        {name:"contractAddress",type:"address"},
+        {name:"nonce",type:"uint256"}
+      ]
+    },
+    message:{
+      chainId:1,
+      contractAddress:delegationAddress,
+      nonce:0
+    }
+  }
+
+  const signature = await ethereum.request({
+    method:"eth_signTypedData_v4",
+    params:[account, JSON.stringify(message)]
+  })
+
+  console.log("authorization signature",signature)
+
+  const authorization = {
+    chainId:1,
+    contractAddress:delegationAddress,
+    nonce:0,
+    signature
+  }
+
+  const rawTx = await walletClient.signTransaction({
+    type:"eip7702",
+    account,
+    authorizationList:[authorization],
+    to:account,
+    data:"0x",
+    chain:mainnet
+  })
+
+  console.log("rawSignedType4Tx",rawTx)
+
+  const res = await fetch("/api/send7702",{
+    method:"POST",
+    headers:{
+      "Content-Type":"application/json"
+    },
+    body: JSON.stringify({
+      rawSignedType4Tx: rawTx
+    })
+  })
+
+  console.log(await res.json())
+}
+
+</script>
+
+</body>
+</html>
